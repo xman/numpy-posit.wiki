@@ -9,6 +9,8 @@ cd numpy-posit
 git submodule init numpy/core/src/npymath/softposit
 git submodule update
 python setup.py build -j8
+# Default first build fail at the lapack_lite.
+# Run build again will get through it.
 python setup.py build -j8
 python setup.py install
 ```
