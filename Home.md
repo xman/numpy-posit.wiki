@@ -1,6 +1,17 @@
 Welcome to the numpy-posit wiki!
 
 ## Installation
+### Install from pip server.
+```bash
+pip install numpy-posit
+```
+### Install from wheels.
+Download a suitable wheel from here.
+```bash
+pip install numpy_posit-1.15.2.0.0.1.dev2-cp36-cp36m-manylinux1_x86_64.whl
+```
+
+### Install from source.
 ```bash
 pip install Cython
 git clone https://github.com/xman/numpy-posit.git
