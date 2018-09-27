@@ -1,5 +1,3 @@
-Welcome to the numpy-posit wiki!
-
 ## Installation
 ### Install from pip server.
 ```bash
