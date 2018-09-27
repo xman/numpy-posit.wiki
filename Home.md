@@ -6,7 +6,7 @@ Welcome to the numpy-posit wiki!
 pip install numpy-posit
 ```
 ### Install from wheels.
-Download a suitable wheel from here.
+Download a suitable wheel from [[here|Wheels of numpy-posit]] to install with pip.
 ```bash
 pip install numpy_posit-1.15.2.0.0.1.dev2-cp36-cp36m-manylinux1_x86_64.whl
 ```
